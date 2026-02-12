@@ -68,7 +68,7 @@ int main() {
         }
         
         printf("------------------\n");
-        usleep(500000); // Wait 0.5s between cycles just so we can read it
+        usleep(500000); //  Wait 0.5s between cycles just so we can read it
     }
 
     return 0;
